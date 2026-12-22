@@ -52,7 +52,7 @@ I build web products end to end: React and Next.js in front, NestJS, Express, Fa
 
 ## What I work with
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, Python, Java, C, SQL |
 | **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui, Framer Motion, React Native |
@@ -63,7 +63,7 @@ I build web products end to end: React and Next.js in front, NestJS, Express, Fa
 
 ## Where I have worked
 
-| | | |
+| Company | Role | When |
 | --- | --- | --- |
 | **Rezolve Ai** | Full Stack Developer | Jan 2026 to now |
 | **SceneCoding**, Bangalore | Full Stack Developer | Aug to Dec 2025 |
