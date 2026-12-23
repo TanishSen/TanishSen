@@ -3,9 +3,9 @@
   <img src="assets/banner-light.svg" alt="Tanish Sen. A path search finds its way around the letters of the name." width="100%" />
 </picture>
 
-### Full stack developer at Rezolve Ai
+### Full stack and AI engineer at Rezolve Ai
 
-I build web products end to end: React and Next.js in front, NestJS, Express, FastAPI or Spring Boot behind. At work that is an AI voice concierge for hotels, where guests talk to an agent live over LiveKit.
+I build AI agents and the products around them. At work I built a deep research agent with LangGraph, LangChain and Deep Agents that checks each cited claim against its source. I also work on voice agents, their prompts, and React and Next.js front ends.
 
 **[tanishsen.com](https://www.tanishsen.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tanishsen/) &nbsp;·&nbsp; [Email](mailto:tanishsen.2520@gmail.com)
 
@@ -54,12 +54,12 @@ I build web products end to end: React and Next.js in front, NestJS, Express, Fa
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, Python, Java, C, SQL |
-| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui, Framer Motion, React Native |
+| **AI and voice** | LangGraph, LangChain, Deep Agents, prompt engineering, MCP, LiveKit, Pipecat, Gemini API |
+| **Languages** | TypeScript, JavaScript, Python, Java, Dart, C, SQL |
+| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui, Framer Motion, Three.js, Flutter, React Native |
 | **Backend** | Node.js, NestJS, Express, FastAPI, Spring Boot |
-| **AI and voice** | LiveKit, LangGraph, Gemini API, agent skills |
 | **Data** | PostgreSQL, MongoDB, Prisma, Drizzle |
-| **Testing and tools** | Vitest, Postman, GitHub Actions, Figma |
+| **Testing and tools** | Vitest, Postman, Docker, GitHub Actions, Figma |
 
 ## Where I have worked
 
