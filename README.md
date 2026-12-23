@@ -16,7 +16,7 @@ I build AI agents and the products around them. At work I built a deep research 
     <td colspan="2" valign="top">
       <a href="https://github.com/TanishSen/BackPAC-Fe"><img src="assets/backpac.webp" alt="Four screens of BackPAC: past trips, the welcome screen, a chat about Goa and the Premium page" /></a>
       <h3><a href="https://github.com/TanishSen/BackPAC-Fe">BackPAC</a></h3>
-      <p>A travel planner you talk to. A LangGraph orchestrator hands each request to a trains, flights or stays agent, over live voice. I built the app, the backend and the agents.</p>
+      <p>A travel planner you talk to. A LangGraph orchestrator hands each request to a train, flight or hotel agent, all in one live voice call. I built the app, the backend and the agents.</p>
       <p><b>Flutter · FastAPI · LangGraph · LiveKit</b> &nbsp;|&nbsp; <a href="https://github.com/TanishSen/BackPAC-Fe">App</a> · <a href="https://github.com/TanishSen/BackPAC-Backend">Backend</a> · <a href="https://github.com/TanishSen/BackPAC-Agent">Agents</a></p>
     </td>
   </tr>
