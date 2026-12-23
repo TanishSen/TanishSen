@@ -9,6 +9,12 @@ I build AI agents and the products around them. At work I built a deep research 
 
 **[tanishsen.com](https://www.tanishsen.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tanishsen/) &nbsp;·&nbsp; [Email](mailto:tanishsen.2520@gmail.com)
 
+## Take a break
+
+<a href="https://www.tanishsen.com/orrery"><img src="assets/orrery.svg" alt="Orrery. A comet flies from planet to planet without stopping. Click to play." width="100%" /></a>
+
+**[Play Orrery](https://www.tanishsen.com/orrery)**, a one-tap game in your browser. Let the comet go at the right moment and the next planet will catch it. &nbsp;·&nbsp; [Code](https://github.com/TanishSen/orrery)
+
 ## Projects
 
 <table>
