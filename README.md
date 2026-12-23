@@ -5,13 +5,21 @@
 
 ### Full stack and AI engineer at Rezolve Ai
 
-I build AI agents and the products around them. At work I built a deep research agent with LangGraph, LangChain and Deep Agents that checks each cited claim against its source. I also work on voice agents, their prompts, and React and Next.js front ends.
+I build AI agents and the products around them. At work I built a deep research agent with LangGraph, LangChain and Deep Agents that checks each cited claim against its source. I am also the main developer of the React app for a Luxottica eyewear demo (Vision Express, Ray-Ban), and I work on voice agents and their prompts.
 
 **[tanishsen.com](https://www.tanishsen.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tanishsen/) &nbsp;·&nbsp; [Email](mailto:tanishsen.2520@gmail.com)
 
 ## Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/TanishSen/BackPAC-Fe"><img src="assets/backpac.webp" alt="Four screens of BackPAC: past trips, the welcome screen, a chat about Goa and the Premium page" /></a>
+      <h3><a href="https://github.com/TanishSen/BackPAC-Fe">BackPAC</a></h3>
+      <p>A travel planner you talk to. A LangGraph orchestrator hands each request to a trains, flights or stays agent, over live voice. I built the app, the backend and the agents.</p>
+      <p><b>Flutter · FastAPI · LangGraph · LiveKit</b> &nbsp;|&nbsp; <a href="https://github.com/TanishSen/BackPAC-Fe">App</a> · <a href="https://github.com/TanishSen/BackPAC-Backend">Backend</a> · <a href="https://github.com/TanishSen/BackPAC-Agent">Agents</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/TanishSen/Pathfinding-Visualizer"><img src="assets/pathfinding.webp" alt="A solved maze in the pathfinding visualizer" /></a>
